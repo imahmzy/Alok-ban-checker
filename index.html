@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07120d">
+  <meta name="description" content="Futuristic WhatsApp number status checker">
+  <title>WA CHECK // Alok Ban Checker</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="apple-touch-icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="grid"></div>
+
+  <main class="page">
+    <section class="card">
+      <div class="topline"><span></span> SECURE NUMBER CHECK <span></span></div>
+
+      <div class="brand">
+        <img src="logo.svg" alt="WA Check logo">
+      </div>
+
+      <h1>WA <b>CHECK</b></h1>
+      <p class="subtitle">WhatsApp Number Status</p>
+
+      <form id="checkerForm">
+        <label for="phone">ENTER NUMBER</label>
+        <div class="input-wrap">
+          <span class="prefix">+</span>
+          <input id="phone" type="tel" inputmode="tel" autocomplete="tel"
+                 placeholder="234 801 234 5678" required>
+          <span class="status-dot"></span>
+        </div>
+        <button type="submit"><span>CHECK NUMBER</span><i>›</i></button>
+      </form>
+
+      <div id="result" class="result hidden" aria-live="polite">
+        <div id="resultIcon" class="result-icon"></div>
+        <div>
+          <div class="result-label">STATUS RESULT</div>
+          <h2 id="resultTitle"></h2>
+          <p id="resultText"></p>
+        </div>
+      </div>
+
+      <div class="bottomline">
+        <span>WA-CHECK</span>
+        <span>ONLINE</span>
+        <span>2026</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>WA CHECK // NUMBER STATUS TOOL</footer>
+  <script src="script.js"></script>
+</body>
+</html>
